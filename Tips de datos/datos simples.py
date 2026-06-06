@@ -1,0 +1,7 @@
+"scrips"
+
+int 
+
+float
+
+bool
