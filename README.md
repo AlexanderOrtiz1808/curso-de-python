@@ -1,8 +1,13 @@
-# 🐍 Mi Curso de Python 
+# 🐍 My Python Course (Study Notes)
 
-¡Hola! Bienvenido a mi primer repositorio. 
+Hello! Welcome to my very first repository.
 
-Este espacio funciona como mi libreta de apuntes digital. Aquí guardo todas mis prácticas, ejercicios lógicos y notas de estudio mientras construyo mis bases como desarrollador de software.
+This space serves as my digital notebook. Here, I keep all my practices, logic exercises, and study notes as I build my foundations as a Software Engineer.
 
-**Nota importante:** 
-El código de este repositorio fue creado siguiendo las prácticas y ejercicios del curso de Phyton de Soy Dalto. Se publica aquí con fines estrictamente educativos, para documentar mi progreso de aprendizaje y servir como portafolio personal.
+**Important Note:** The code in this repository was created by following the practices and exercises from the Python course by *Soy Dalto*. It is published here for strictly educational purposes, to document my learning progress and track my evolution.
+
+---
+
+### 🌟 Looking for my original work?
+If you want to see my 100% original coding projects, logic experiments, and the tools I have built from scratch, please visit my main portfolio repository: 
+👉 **[my-python-projects](https://github.com/AlexanderOrtiz1808/my-python-projects)**
